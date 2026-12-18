@@ -2,20 +2,14 @@
   {
     "path": "/Pomodoro-Musei-di-Pesaro/Pesaro-Museums-Notebook/blob/main/CONTRIBUTING.md",
     "title": "/blob/main/CONTRIBUTING.md",
-    "count": 2,
-    "uniques": 2
+    "count": 3,
+    "uniques": 3
   },
   {
     "path": "/Pomodoro-Musei-di-Pesaro/Pesaro-Museums-Notebook/blob/main/SECURITY.md",
     "title": "/blob/main/SECURITY.md",
     "count": 2,
     "uniques": 2
-  },
-  {
-    "path": "/Pomodoro-Musei-di-Pesaro/Pesaro-Museums-Notebook/actions",
-    "title": "/actions",
-    "count": 1,
-    "uniques": 1
   },
   {
     "path": "/Pomodoro-Musei-di-Pesaro/Pesaro-Museums-Notebook/blob/main/.gitignore",
@@ -44,6 +38,12 @@
   {
     "path": "/Pomodoro-Musei-di-Pesaro/Pesaro-Museums-Notebook/forks",
     "title": "/forks",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/Pomodoro-Musei-di-Pesaro/Pesaro-Museums-Notebook/graphs/commit-activity",
+    "title": "/graphs/commit-activity",
     "count": 1,
     "uniques": 1
   },

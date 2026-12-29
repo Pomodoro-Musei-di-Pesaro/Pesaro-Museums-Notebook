@@ -1,11 +1,5 @@
 [
   {
-    "path": "/Pomodoro-Musei-di-Pesaro/Pesaro-Museums-Notebook/blob/main/SECURITY.md",
-    "title": "/blob/main/SECURITY.md",
-    "count": 3,
-    "uniques": 3
-  },
-  {
     "path": "/Pomodoro-Musei-di-Pesaro/Pesaro-Museums-Notebook/blob/main/CODE_OF_CONDUCT.md",
     "title": "/blob/main/CODE_OF_CONDUCT.md",
     "count": 2,
@@ -18,14 +12,20 @@
     "uniques": 2
   },
   {
-    "path": "/Pomodoro-Musei-di-Pesaro/Pesaro-Museums-Notebook/actions/workflows/LaTeX_Action.yml",
-    "title": "/actions/workflows/LaTeX_Action.yml",
-    "count": 1,
-    "uniques": 1
+    "path": "/Pomodoro-Musei-di-Pesaro/Pesaro-Museums-Notebook/blob/main/LICENSE",
+    "title": "/blob/main/LICENSE",
+    "count": 2,
+    "uniques": 2
   },
   {
-    "path": "/Pomodoro-Musei-di-Pesaro/Pesaro-Museums-Notebook/blob/main/.gitignore",
-    "title": "/blob/main/.gitignore",
+    "path": "/Pomodoro-Musei-di-Pesaro/Pesaro-Museums-Notebook/blob/main/SECURITY.md",
+    "title": "/blob/main/SECURITY.md",
+    "count": 2,
+    "uniques": 2
+  },
+  {
+    "path": "/Pomodoro-Musei-di-Pesaro/Pesaro-Museums-Notebook/actions/workflows/LaTeX_Action.yml",
+    "title": "/actions/workflows/LaTeX_Action.yml",
     "count": 1,
     "uniques": 1
   },
@@ -42,20 +42,14 @@
     "uniques": 1
   },
   {
-    "path": "/Pomodoro-Musei-di-Pesaro/Pesaro-Museums-Notebook/commits/main",
-    "title": "/commits/main",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "path": "/Pomodoro-Musei-di-Pesaro/Pesaro-Museums-Notebook/forks",
-    "title": "/forks",
-    "count": 1,
-    "uniques": 1
-  },
-  {
     "path": "/Pomodoro-Musei-di-Pesaro/Pesaro-Museums-Notebook/graphs/commit-activity",
     "title": "/graphs/commit-activity",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/Pomodoro-Musei-di-Pesaro/Pesaro-Museums-Notebook/issues",
+    "title": "/issues",
     "count": 1,
     "uniques": 1
   }
